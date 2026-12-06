@@ -1,0 +1,896 @@
+{
+ "atualizado": "2026-12-06",
+ "cobertura": "Pague Menos: catálogo completo de GLP-1 consultado em 06/12/2026. Extrafarma, Drogaria Globo, Drogasil e Droga Raia: só Mounjaro nesta coleta (Drogasil 7,5/10/12,5 mg vieram de cópia em cache de out/2026). As demais apresentações nessas redes entram na próxima atualização.",
+ "ofertas": [
+  {
+   "p": "mounjaro-2.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1559.99,
+   "lista": 1583.32,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/mounjaro-2-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1924.99,
+   "lista": 1953.88,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/mounjaro-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-7.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 2454.99,
+   "lista": 2491.5,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/mounjaro-7-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-10",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 2861.99,
+   "lista": 2905.25,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/mounjaro-10mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-12.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 3420.99,
+   "lista": 3421.7,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/mounjaro-12-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-15",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 3330.99,
+   "lista": 3506.94,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/mounjaro-15mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-2.5",
+   "rede": "Extrafarma",
+   "q": 1,
+   "preco": 1559.99,
+   "lista": 1583.32,
+   "data": "2026-12-06",
+   "url": "https://www.extrafarma.com.br/mounjaro-2-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-5",
+   "rede": "Extrafarma",
+   "q": 1,
+   "preco": 1924.99,
+   "lista": 1953.88,
+   "data": "2026-12-06",
+   "url": "https://www.extrafarma.com.br/mounjaro-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-7.5",
+   "rede": "Extrafarma",
+   "q": 1,
+   "preco": 2454.99,
+   "lista": 2491.5,
+   "data": "2026-12-06",
+   "url": "https://www.extrafarma.com.br/mounjaro-7-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-10",
+   "rede": "Extrafarma",
+   "q": 1,
+   "preco": 2861.99,
+   "lista": 2905.25,
+   "data": "2026-12-06",
+   "url": "https://www.extrafarma.com.br/mounjaro-10mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-12.5",
+   "rede": "Extrafarma",
+   "q": 1,
+   "preco": 3420.99,
+   "lista": 3421.7,
+   "data": "2026-12-06",
+   "url": "https://www.extrafarma.com.br/mounjaro-12-5mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-15",
+   "rede": "Extrafarma",
+   "q": 1,
+   "preco": 3330.99,
+   "lista": 3506.94,
+   "data": "2026-12-06",
+   "url": "https://www.extrafarma.com.br/mounjaro-15mg-com-4-seringas/p"
+  },
+  {
+   "p": "mounjaro-2.5",
+   "rede": "Drogaria Globo",
+   "q": 1,
+   "preco": 1602.65,
+   "lista": 1742.01,
+   "data": "2026-12-06",
+   "url": "https://www.drogariaglobo.com.br/mounjaro-tirzepatida-2-5mg-solucao-injetavel-0-5ml---4-canetas-aplicadoras/p"
+  },
+  {
+   "p": "mounjaro-5",
+   "rede": "Drogaria Globo",
+   "q": 1,
+   "preco": 1977.72,
+   "lista": 2149.7,
+   "data": "2026-12-06",
+   "url": "https://www.drogariaglobo.com.br/mounjaro-tirzepatida-5mg-solucao-injetavel-0-5ml---4-canetas-aplicadoras/p"
+  },
+  {
+   "p": "mounjaro-7.5",
+   "rede": "Drogaria Globo",
+   "q": 1,
+   "preco": 2521.9,
+   "lista": 2741.2,
+   "data": "2026-12-06",
+   "url": "https://www.drogariaglobo.com.br/mounjaro-tirzepatida-7-5mg-solucao-injetavel-0-5ml---4-canetas-aplicadoras/p"
+  },
+  {
+   "p": "mounjaro-10",
+   "rede": "Drogaria Globo",
+   "q": 1,
+   "preco": 2940.72,
+   "lista": 3196.43,
+   "data": "2026-12-06",
+   "url": "https://www.drogariaglobo.com.br/mounjaro-tirzepatida-10mg-solucao-injetavel-0-5ml---4-canetas-aplicadoras/p"
+  },
+  {
+   "p": "mounjaro-12.5",
+   "rede": "Drogaria Globo",
+   "q": 1,
+   "preco": 3463.45,
+   "lista": 3764.62,
+   "data": "2026-12-06",
+   "url": "https://www.drogariaglobo.com.br/mounjaro-tirzepatida-12-5mg-solucao-injetavel-0-5ml---4-canetas-aplicadoras/p"
+  },
+  {
+   "p": "mounjaro-15",
+   "rede": "Drogaria Globo",
+   "q": 1,
+   "preco": 3549.74,
+   "lista": 3858.41,
+   "data": "2026-12-06",
+   "url": "https://www.drogariaglobo.com.br/mounjaro-tirzepatida-15mg-solucao-injetavel-0-5ml---4-canetas-aplicadoras/p"
+  },
+  {
+   "p": "mounjaro-2.5",
+   "rede": "Drogasil",
+   "q": 1,
+   "preco": 1422.52,
+   "data": "2026-12-06",
+   "url": "https://www.drogasil.com.br/mounjaro-2-5mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272170.html",
+   "obs": "Preço exibido no site; pode depender de cadastro no Lilly Melhor Para Você"
+  },
+  {
+   "p": "mounjaro-5",
+   "rede": "Drogasil",
+   "q": 1,
+   "preco": 1779.43,
+   "data": "2026-12-06",
+   "url": "https://www.drogasil.com.br/mounjaro-5mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272173.html",
+   "obs": "Preço exibido no site; pode depender de cadastro no Lilly Melhor Para Você"
+  },
+  {
+   "p": "mounjaro-7.5",
+   "rede": "Drogasil",
+   "q": 1,
+   "preco": 2299.0,
+   "data": "2026-10-25",
+   "url": "https://www.drogasil.com.br/mounjaro-7-5mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272174.html",
+   "obs": "Cópia em cache de 25/10/2026"
+  },
+  {
+   "p": "mounjaro-10",
+   "rede": "Drogasil",
+   "q": 1,
+   "preco": 2699.0,
+   "data": "2026-10-25",
+   "url": "https://www.drogasil.com.br/mounjaro-10mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272177.html",
+   "obs": "Cópia em cache de 25/10/2026"
+  },
+  {
+   "p": "mounjaro-12.5",
+   "rede": "Drogasil",
+   "q": 1,
+   "preco": 3199.0,
+   "data": "2026-10-05",
+   "url": "https://www.drogasil.com.br/mounjaro-12-5mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272181.html",
+   "obs": "Cópia em cache de 05/10/2026"
+  },
+  {
+   "p": "mounjaro-15",
+   "rede": "Drogasil",
+   "q": 1,
+   "preco": 3499.0,
+   "data": "2026-12-06",
+   "url": "https://www.drogasil.com.br/mounjaro-15mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272202.html"
+  },
+  {
+   "p": "mounjaro-5",
+   "rede": "Droga Raia",
+   "q": 1,
+   "preco": 1779.43,
+   "data": "2026-12-06",
+   "url": "https://www.drogaraia.com.br/mounjaro-5mg-solucao-injetavel-0-5ml-4-canetas-aplicadoras-1272173.html"
+  },
+  {
+   "p": "ozempic-0.25-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1279.99,
+   "lista": 1298.54,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/ozempic-0-25mg-mais-0-5mg-com-1-sistema-mais-6-agulhas/p"
+  },
+  {
+   "p": "ozempic-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1279.99,
+   "lista": 1298.54,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/ozempic-1mg-com-1-sistema-mais-4-agulhas-novo-fine-4mm/p"
+  },
+  {
+   "p": "extensior-0.25-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 886.99,
+   "lista": 887.63,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/extensior-fxt-0-25mgmais0-5mg-solucao-injetavel-5ml/p"
+  },
+  {
+   "p": "extensior-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 916.99,
+   "lista": 917.69,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/extensior-1mg-solucao-injetavel-3ml/p"
+  },
+  {
+   "p": "ozivy-0.25-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 370.99,
+   "lista": 371.25,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/ozivy-1-34mg-ml-semaglutida-solucao-injetavel-mais-6-agulhas/p"
+  },
+  {
+   "p": "ozivy-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 609.49,
+   "lista": 656.03,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/ozivy-1-34mg-ml-semaglutida-solucao-injetavel-mais-4-agulhas/p"
+  },
+  {
+   "p": "ozivy-1",
+   "rede": "Pague Menos",
+   "q": 2,
+   "preco": 1096.99,
+   "lista": 1180.84,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/ozivy-1-34mg-ml-semaglutida-solucao-injetavel-mais-8-agulhas/p"
+  },
+  {
+   "p": "semaclique-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 646.99,
+   "lista": 656.03,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/semaclique-0-25-e-0-5mg-semaglutida-injetavel-1-caneta-mais-6-agulhas/p",
+   "obs": "O site chama de 1 mg/3 mL, mas o endereço da página cita 0,25/0,5 mg; confirmar na compra"
+  },
+  {
+   "p": "semavy-0.25-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 372.99,
+   "lista": 384.64,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/semavy-1mg-semaglutina-injetavel-1-caneta-mais-6-agulhas/p",
+   "estoque": false
+  },
+  {
+   "p": "semavy-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 654.99,
+   "lista": 675.71,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/semavy-1mg-semaglutina-injetavel-1-caneta-mais-4-agulhas/p"
+  },
+  {
+   "p": "owozy-0.25-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 670.99,
+   "lista": 680.41,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/owozy-0-25mg-mais-0-5mg-semaglutida-injetavel-1-caneta-mais-6-agulhas/p"
+  },
+  {
+   "p": "owozy-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 738.99,
+   "lista": 748.45,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/owozy-1mg-semaglutida-injetavel-1-caneta-mais-4-agulhas/p"
+  },
+  {
+   "p": "wegovy-0.25",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1279.99,
+   "lista": 1298.54,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/wegovy-0-25mg-1-5ml-c-1-sistema-mais4-agulha/p"
+  },
+  {
+   "p": "wegovy-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1279.99,
+   "lista": 1298.54,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/wegovy-0-5mg-1-5ml-c-1-sistema-mais4-agulha/p"
+  },
+  {
+   "p": "wegovy-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1279.99,
+   "lista": 1298.54,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/wegovy-1mg-3ml-c-1-sistema-mais4-agulha/p"
+  },
+  {
+   "p": "wegovy-1.7",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1916.99,
+   "lista": 1945.09,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/wegovy-1-7mg-3ml-c-1-sistema-mais4-agulha/p"
+  },
+  {
+   "p": "wegovy-2.4",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 2464.99,
+   "lista": 2501.8,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/wegovy-2-4mg-3ml-c-1-sistema-mais4-agulha/p"
+  },
+  {
+   "p": "poviztra-0.25",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 771.99,
+   "lista": 772.38,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/poviztra-semaglutida-0-25mg-0-68mg-ml-solucao-injetavel-1-5-ml/p"
+  },
+  {
+   "p": "poviztra-0.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 886.99,
+   "lista": 887.63,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/poviztra-semaglutida-0-5mg-1-34mg-ml-solucao-injetavel-1-5ml/p"
+  },
+  {
+   "p": "poviztra-1",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 916.99,
+   "lista": 917.69,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/poviztra-semaglutida-fxt-1mg-1-34mg-ml-solucao-injetavel-3ml/p"
+  },
+  {
+   "p": "poviztra-1.7",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1250.99,
+   "lista": 1251.69,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/poviztra-semaglutida-fxt-1-7mg-2-27mg-ml-solucao-injetavel-3ml/p"
+  },
+  {
+   "p": "poviztra-2.4",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1501.99,
+   "lista": 1502.2,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/poviztra-semaglutida-fxt-2-4mg-3-2mg-ml-solucao-injetavel-3ml/p"
+  },
+  {
+   "p": "rybelsus-3",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1281.99,
+   "lista": 1300.53,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/rybelsus-3mg-com-30-comprimidos/p"
+  },
+  {
+   "p": "rybelsus-7",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1282.99,
+   "lista": 1301.17,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/rybelsus-7mg-com-30-comprimidos/p"
+  },
+  {
+   "p": "rybelsus-14",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 1282.99,
+   "lista": 1301.17,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/rybelsus-14mg-com-30-comprimidos/p"
+  },
+  {
+   "p": "saxenda",
+   "rede": "Pague Menos",
+   "q": 3,
+   "preco": 863.99,
+   "lista": 1057.2,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/saxenda-6mg-ml-solucao-injetavel-com-3-sistemas-de-aplicacao/p"
+  },
+  {
+   "p": "victoza",
+   "rede": "Pague Menos",
+   "q": 2,
+   "preco": 643.99,
+   "lista": 704.77,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/victoza-6mg-ml-solucao-injetavel-com-2-sistema-de-aplicacao/p",
+   "estoque": false
+  },
+  {
+   "p": "olire",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 338.99,
+   "lista": 349.93,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/olire-6mg-ml-1-caneta-aplicadora-com-3-ml-de-solucao-injetavel/p",
+   "estoque": false
+  },
+  {
+   "p": "olire",
+   "rede": "Pague Menos",
+   "q": 3,
+   "preco": 839.99,
+   "lista": 866.24,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/olire-6mg-ml-3-canetas-aplicadoras-com-3-ml-de-solucao-injetavel/p",
+   "estoque": false
+  },
+  {
+   "p": "lirux",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 338.99,
+   "lista": 349.93,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/lirux-6-mg-ml-solucao-injetavel-3-ml-mais-1-caneta/p"
+  },
+  {
+   "p": "lirux",
+   "rede": "Pague Menos",
+   "q": 2,
+   "preco": 559.99,
+   "lista": 577.5,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/lirux-6-mg-ml-solucao-injetavel-3ml-mais-2-canetas/p"
+  },
+  {
+   "p": "trulicity-0.75",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 589.99,
+   "lista": 612.67,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/trulicity-0-75mg-0-5ml-solucao-injetavel-com-04-canetas-aplicadoras/p"
+  },
+  {
+   "p": "trulicity-1.5",
+   "rede": "Pague Menos",
+   "q": 1,
+   "preco": 372.99,
+   "lista": 373.87,
+   "data": "2026-12-06",
+   "url": "https://www.paguemenos.com.br/trulicity-1-5mg-0-5ml-solucao-injetavel-com-2-unidades/p"
+  }
+ ],
+ "programas": [
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-1": 1
+   },
+   "preco": 464.81,
+   "canal": "digital",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-1": 2
+   },
+   "preco": 798.0,
+   "canal": "digital",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-1": 3
+   },
+   "preco": 999.0,
+   "canal": "digital e loja física",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-1": 1
+   },
+   "preco": 498.02,
+   "canal": "loja física",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-1": 2
+   },
+   "preco": 863.22,
+   "canal": "loja física",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-0.25-0.5": 1
+   },
+   "preco": 278.89,
+   "canal": "digital",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "Mantecorp",
+   "programa": "Mantecorp Saúde",
+   "itens": {
+    "semavy-0.25-0.5": 1
+   },
+   "preco": 298.81,
+   "canal": "loja física",
+   "data": "2026-12-06",
+   "fonte": "Material do programa enviado pela médica",
+   "url": ""
+  },
+  {
+   "lab": "EMS",
+   "programa": "Vida + Leve",
+   "itens": {
+    "ozivy-1": 3
+   },
+   "preco": 999.0,
+   "canal": "farmácias participantes",
+   "data": "2026-07-15",
+   "fonte": "Folhapress/TNH1",
+   "url": "https://www.tnh1.com.br/noticia/nid/ems-reduz-preco-do-ozivy-e-passa-a-oferecer-tres-canetas-por-r-999/"
+  },
+  {
+   "lab": "EMS",
+   "programa": "Vida + Leve",
+   "itens": {
+    "ozivy-1": 2
+   },
+   "preco": 863.23,
+   "canal": "pacote inicial (3 primeiros meses)",
+   "data": "2026-06-22",
+   "fonte": "Exame",
+   "url": "https://exame.com/invest/minhas-financas/ozivy-quanto-custa-perder-peso-com-o-ozempic-brasileiro/"
+  },
+  {
+   "lab": "EMS",
+   "programa": "Vida + Leve (preço na Araujo)",
+   "itens": {
+    "ozivy-0.25-0.5": 1
+   },
+   "preco": 248.81,
+   "canal": "Drogaria Araujo",
+   "data": "2026-11-23",
+   "fonte": "Blog Araujo",
+   "url": "https://araujo.com.br/blog/semaglutida-generico-opcoes-aprovadas/"
+  },
+  {
+   "lab": "EMS",
+   "programa": "Vida + Leve (preço na Araujo)",
+   "itens": {
+    "ozivy-1": 1
+   },
+   "preco": 332.94,
+   "canal": "Drogaria Araujo",
+   "data": "2026-11-23",
+   "fonte": "Blog Araujo",
+   "url": "https://araujo.com.br/blog/semaglutida-generico-opcoes-aprovadas/"
+  },
+  {
+   "lab": "Brace Pharma (Grupo EMS)",
+   "programa": "Condição de lançamento",
+   "itens": {
+    "semaclique-1": 1
+   },
+   "preco": 464.81,
+   "canal": "farmácias",
+   "data": "2026-11-06",
+   "fonte": "A Crítica",
+   "url": "https://acritica.net/saude/semaclique-preco-diabetes/"
+  },
+  {
+   "lab": "Brace Pharma (Grupo EMS)",
+   "programa": "Condição de lançamento",
+   "itens": {
+    "semaclique-1": 3
+   },
+   "preco": 999.0,
+   "canal": "farmácias",
+   "data": "2026-11-06",
+   "fonte": "A Crítica",
+   "url": "https://acritica.net/saude/semaclique-preco-diabetes/"
+  },
+  {
+   "lab": "Biolab/Sandoz",
+   "programa": "Condição de lançamento",
+   "itens": {
+    "owozy-0.25-0.5": 1
+   },
+   "preco": 443.0,
+   "canal": "farmácias",
+   "data": "2026-11-09",
+   "fonte": "Blog TV Web Sertão",
+   "url": "https://www.blogtvwebsertao.com.br/2026/11/nova-caneta-de-semaglutida-chega-as.html"
+  },
+  {
+   "lab": "Biolab/Sandoz",
+   "programa": "Condição de lançamento",
+   "itens": {
+    "owozy-1": 1
+   },
+   "preco": 488.0,
+   "canal": "farmácias",
+   "data": "2026-11-09",
+   "fonte": "Blog TV Web Sertão",
+   "url": "https://www.blogtvwebsertao.com.br/2026/11/nova-caneta-de-semaglutida-chega-as.html"
+  },
+  {
+   "lab": "Biolab/Sandoz",
+   "programa": "Condição de lançamento",
+   "itens": {
+    "owozy-1": 3
+   },
+   "preco": 1047.0,
+   "canal": "farmácias",
+   "data": "2026-11-09",
+   "fonte": "Blog TV Web Sertão",
+   "url": "https://www.blogtvwebsertao.com.br/2026/11/nova-caneta-de-semaglutida-chega-as.html"
+  },
+  {
+   "lab": "Novo Nordisk",
+   "programa": "NovoDia",
+   "itens": {
+    "ozempic-0.25-0.5": 1
+   },
+   "preco": 975.0,
+   "canal": "e-commerce (R$ 1.075 em loja)",
+   "data": "2026-10-15",
+   "fonte": "Blog Araujo",
+   "url": "https://araujo.com.br/blog/?p=8214"
+  },
+  {
+   "lab": "Novo Nordisk",
+   "programa": "NovoDia",
+   "itens": {
+    "ozempic-1": 1
+   },
+   "preco": 999.0,
+   "canal": "e-commerce (R$ 1.099 em loja)",
+   "data": "2026-10-15",
+   "fonte": "Blog Araujo",
+   "url": "https://araujo.com.br/blog/?p=8214"
+  },
+  {
+   "lab": "Novo Nordisk",
+   "programa": "NovoDia",
+   "itens": {
+    "wegovy-0.25": 1
+   },
+   "preco": 875.0,
+   "canal": "e-commerce (R$ 925 em loja)",
+   "data": "2026-03-02",
+   "fonte": "Correio",
+   "url": "https://www.correio24horas.com.br/asteriscao/as-vesperas-do-fim-da-patente-da-semaglutida-farmaceutica-anuncia-corte-nos-precos-de-wegovy-e-rybelsus-0326"
+  },
+  {
+   "lab": "Novo Nordisk",
+   "programa": "NovoDia",
+   "itens": {
+    "wegovy-1.7": 1
+   },
+   "preco": 1399.0,
+   "canal": "e-commerce (R$ 1.499 em loja)",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Novo Nordisk",
+   "programa": "NovoDia",
+   "itens": {
+    "wegovy-2.4": 1
+   },
+   "preco": 1749.0,
+   "canal": "e-commerce (R$ 1.849 em loja)",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Novo Nordisk",
+   "programa": "NovoDia",
+   "itens": {
+    "rybelsus-3": 1
+   },
+   "preco": 565.0,
+   "canal": "programa",
+   "data": "2026-11-01",
+   "fonte": "Bloomberg Línea",
+   "url": "https://www.bloomberglinea.com.br/saude/medicos-ja-receitam-compre-o-mais-barato-em-canetas-emagrecedoras-no-brasil/"
+  },
+  {
+   "lab": "Eurofarma",
+   "programa": "EuroCuida",
+   "itens": {
+    "poviztra-0.25": 1
+   },
+   "preco": 295.0,
+   "canal": "programa",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Eurofarma",
+   "programa": "EuroCuida",
+   "itens": {
+    "poviztra-0.5": 1
+   },
+   "preco": 295.0,
+   "canal": "programa",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Eurofarma",
+   "programa": "EuroCuida",
+   "itens": {
+    "poviztra-1": 1
+   },
+   "preco": 309.0,
+   "canal": "se comprada até 80 dias após a 1ª compra",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Eurofarma",
+   "programa": "EuroCuida",
+   "itens": {
+    "extensior-0.25-0.5": 1
+   },
+   "preco": 399.0,
+   "canal": "programa",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Eurofarma",
+   "programa": "EuroCuida",
+   "itens": {
+    "extensior-1": 1
+   },
+   "preco": 309.0,
+   "canal": "dentro da sequência do programa",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  },
+  {
+   "lab": "Eli Lilly",
+   "programa": "Lilly Melhor Para Você",
+   "itens": {
+    "mounjaro-5": 2
+   },
+   "preco": 2698.0,
+   "canal": "lojas e e-commerce; receita com as 2 caixas",
+   "data": "2026-11-19",
+   "fonte": "Correio",
+   "url": "https://www.correio24horas.com.br/educacao/lilly-amplia-descontos-no-mounjaro-e-lanca-novo-combo-com-duas-caixas-de-5-mg-1126"
+  },
+  {
+   "lab": "Eli Lilly",
+   "programa": "Lilly Melhor Para Você",
+   "itens": {
+    "mounjaro-2.5": 1,
+    "mounjaro-5": 1
+   },
+   "preco": 2250.0,
+   "canal": "lojas e e-commerce; receita com as 2 caixas",
+   "data": "2026-07-01",
+   "fonte": "Diário do Pará / BP Money",
+   "url": "https://diariodopara.com.br/seu-bolso/canetas-emagrecedoras-entram-em-guerra-de-precos-veja-ate-quanto-pode-economizar/"
+  }
+ ],
+ "avisos": [
+  "Lilly: quem comprar qualquer combo de Mounjaro entre 19/11 e 31/12/2026 ganha 10% de desconto numa compra em janeiro de 2027.",
+  "Os preços de programa exigem cadastro do paciente no programa do laboratório e receita; podem mudar sem aviso.",
+  "Wegovy em comprimido foi aprovado pela Anvisa em 04/11/2026, mas ainda não aparece à venda nas redes consultadas."
+ ],
+ "mudancas": {
+  "data": "2026-12-06",
+  "itens": [
+   "Primeira coleta: Pague Menos completa; Mounjaro nas 5 redes (Droga Raia só 5 mg).",
+   "Bulas conferidas: Ozivy vale 8 semanas depois de aberta (antes a página usava 6); Semavy, Owozy, Wegovy e Poviztra 6 semanas; Saxenda e Victoza 1 mês; Olire 4 semanas.",
+   "Bula brasileira do Mounjaro não pede método extra com anticoncepcional oral; a bula da FDA pede barreira por 4 semanas após início e cada aumento.",
+   "Bula do Trulicity não pôde ser lida; fica para a próxima checagem."
+  ]
+ }
+}
